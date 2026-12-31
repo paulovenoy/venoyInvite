@@ -13,3 +13,9 @@ No convite, tente confirmar a presença digitando apenas espaços.
 Confirme a presença como Ana Lima e observe a lista pública em outra aba.
 
 **Resultado esperado.** O cartão público exibe Ana. O painel do anfitrião mantém o nome completo.
+
+## Estado após confirmação manual
+
+Confirme uma presença por nome e tente repetir o envio sem recarregar a página.
+
+**Resultado esperado.** O campo de nome e os botões de confirmação ficam desativados após o primeiro envio bem-sucedido.
