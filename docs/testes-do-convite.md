@@ -85,3 +85,9 @@ No painel, altere um item de Suco para Suco de uva. Acrescente espaços antes e 
 Abra a edição de um item existente no painel e cancele a caixa de texto.
 
 **Resultado esperado.** A lista conserva o nome original após o cancelamento e após recarregar a página.
+
+## Exclusão de item sincronizada
+
+Em um evento de teste, adicione um item descartável. Abra o convite em outra aba e confirme a exclusão pelo painel.
+
+**Resultado esperado.** A entrada desaparece das duas listas. Os demais itens continuam visíveis.
