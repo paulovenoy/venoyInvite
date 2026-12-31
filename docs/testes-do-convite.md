@@ -25,3 +25,9 @@ Confirme uma presença por nome e tente repetir o envio sem recarregar a página
 Em uma sessão nova, sem login nem confirmação local, tente adicionar Suco à lista.
 
 **Resultado esperado.** O convite solicita a confirmação de presença. O item não aparece no painel.
+
+## Item em branco
+
+Confirme uma presença e tente incluir um item contendo apenas espaços.
+
+**Resultado esperado.** O formulário pede que a pessoa informe o que vai levar e não cria um registro.
