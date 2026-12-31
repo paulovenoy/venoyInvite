@@ -55,3 +55,9 @@ Em uma sessão nova, marque o envio anônimo e envie um recado fictício. Consul
 Marque o envio anônimo e tente enviar somente espaços.
 
 **Resultado esperado.** O convite pede uma mensagem antes de enviar. O total de documentos na coleção de mensagens permanece igual.
+
+## Mensagem assinada sem confirmação
+
+Em uma sessão sem nome local e sem login, tente enviar um recado com o anonimato desmarcado.
+
+**Resultado esperado.** O convite orienta a confirmar a presença ou escolher o envio anônimo. O texto permanece disponível para correção.
