@@ -73,3 +73,9 @@ Confirme como Ana Lima e envie um recado assinado. Confira o documento criado na
 No painel, selecione um convidado fictício, solicite a exclusão e cancele na caixa de confirmação.
 
 **Resultado esperado.** A pessoa permanece na lista do painel e no convite aberto em outra aba.
+
+## Edição do nome de um item
+
+No painel, altere um item de Suco para Suco de uva. Acrescente espaços antes e depois do novo nome.
+
+**Resultado esperado.** As duas páginas passam a exibir Suco de uva, sem os espaços extras. O responsável pelo item permanece o mesmo.
