@@ -49,3 +49,9 @@ Com uma presença confirmada, inclua Suco e, depois, Sanduíches. Confira a list
 Em uma sessão nova, marque o envio anônimo e envie um recado fictício. Consulte o registro no Firestore de teste.
 
 **Resultado esperado.** O registro contém o texto e o remetente Anônimo. Após o envio, o campo é limpo e a opção de anonimato volta a ficar desmarcada.
+
+## Mensagem vazia
+
+Marque o envio anônimo e tente enviar somente espaços.
+
+**Resultado esperado.** O convite pede uma mensagem antes de enviar. O total de documentos na coleção de mensagens permanece igual.
