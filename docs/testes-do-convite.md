@@ -43,3 +43,9 @@ Confirme como Ana Lima e inclua Bolo de cenoura. Abra a lista em outra aba.
 Com uma presença confirmada, inclua Suco e, depois, Sanduíches. Confira a lista pública.
 
 **Resultado esperado.** Sanduíches aparece acima de Suco, com o responsável ao lado de cada entrada.
+
+## Mensagem anônima
+
+Em uma sessão nova, marque o envio anônimo e envie um recado fictício. Consulte o registro no Firestore de teste.
+
+**Resultado esperado.** O registro contém o texto e o remetente Anônimo. Após o envio, o campo é limpo e a opção de anonimato volta a ficar desmarcada.
