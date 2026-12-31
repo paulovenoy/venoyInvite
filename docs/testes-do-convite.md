@@ -79,3 +79,9 @@ No painel, selecione um convidado fictício, solicite a exclusão e cancele na c
 No painel, altere um item de Suco para Suco de uva. Acrescente espaços antes e depois do novo nome.
 
 **Resultado esperado.** As duas páginas passam a exibir Suco de uva, sem os espaços extras. O responsável pelo item permanece o mesmo.
+
+## Cancelamento de edição de item
+
+Abra a edição de um item existente no painel e cancele a caixa de texto.
+
+**Resultado esperado.** A lista conserva o nome original após o cancelamento e após recarregar a página.
