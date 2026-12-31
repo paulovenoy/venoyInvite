@@ -31,3 +31,9 @@ Em uma sessão nova, sem login nem confirmação local, tente adicionar Suco à 
 Confirme uma presença e tente incluir um item contendo apenas espaços.
 
 **Resultado esperado.** O formulário pede que a pessoa informe o que vai levar e não cria um registro.
+
+## Autoria de um item
+
+Confirme como Ana Lima e inclua Bolo de cenoura. Abra a lista em outra aba.
+
+**Resultado esperado.** O item aparece com Ana como responsável e o campo de entrada fica vazio depois da gravação.
