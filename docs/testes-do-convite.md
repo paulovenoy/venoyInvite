@@ -67,3 +67,9 @@ Em uma sessão sem nome local e sem login, tente enviar um recado com o anonimat
 Confirme como Ana Lima e envie um recado assinado. Confira o documento criado na coleção de mensagens.
 
 **Resultado esperado.** O campo de remetente contém Ana Lima e o texto do recado está associado ao mesmo documento.
+
+## Cancelamento de exclusão de convidado
+
+No painel, selecione um convidado fictício, solicite a exclusão e cancele na caixa de confirmação.
+
+**Resultado esperado.** A pessoa permanece na lista do painel e no convite aberto em outra aba.
