@@ -97,3 +97,9 @@ Em um evento de teste, adicione um item descartável. Abra o convite em outra ab
 Adicione duas pessoas fictícias, copie a lista pelo painel e cole o conteúdo em um editor de texto.
 
 **Resultado esperado.** O texto contém o título da lista e uma linha por convidado. Confira os nomes completos.
+
+## Cópia de itens com responsável
+
+Adicione itens sob dois nomes fictícios, copie a lista de itens pelo painel e cole em um editor.
+
+**Resultado esperado.** Cada linha relaciona o item com quem vai levá-lo, preservando os pares vistos no painel.
