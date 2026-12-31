@@ -37,3 +37,9 @@ Confirme uma presença e tente incluir um item contendo apenas espaços.
 Confirme como Ana Lima e inclua Bolo de cenoura. Abra a lista em outra aba.
 
 **Resultado esperado.** O item aparece com Ana como responsável e o campo de entrada fica vazio depois da gravação.
+
+## Ordem da lista do piquenique
+
+Com uma presença confirmada, inclua Suco e, depois, Sanduíches. Confira a lista pública.
+
+**Resultado esperado.** Sanduíches aparece acima de Suco, com o responsável ao lado de cada entrada.
