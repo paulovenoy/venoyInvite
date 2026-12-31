@@ -103,3 +103,9 @@ Adicione duas pessoas fictícias, copie a lista pelo painel e cole o conteúdo e
 Adicione itens sob dois nomes fictícios, copie a lista de itens pelo painel e cole em um editor.
 
 **Resultado esperado.** Cada linha relaciona o item com quem vai levá-lo, preservando os pares vistos no painel.
+
+## Cópia da cápsula do tempo
+
+Com a cápsula aberta no painel do evento de teste, copie dois recados conhecidos e cole em um editor.
+
+**Resultado esperado.** Cada bloco contém o remetente e a mensagem correspondente, com um separador entre os blocos.
