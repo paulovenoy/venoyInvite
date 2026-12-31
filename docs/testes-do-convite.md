@@ -19,3 +19,9 @@ Confirme a presença como Ana Lima e observe a lista pública em outra aba.
 Confirme uma presença por nome e tente repetir o envio sem recarregar a página.
 
 **Resultado esperado.** O campo de nome e os botões de confirmação ficam desativados após o primeiro envio bem-sucedido.
+
+## Inclusão de item antes da presença
+
+Em uma sessão nova, sem login nem confirmação local, tente adicionar Suco à lista.
+
+**Resultado esperado.** O convite solicita a confirmação de presença. O item não aparece no painel.
