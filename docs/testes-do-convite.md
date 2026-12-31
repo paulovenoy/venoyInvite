@@ -91,3 +91,9 @@ Abra a edição de um item existente no painel e cancele a caixa de texto.
 Em um evento de teste, adicione um item descartável. Abra o convite em outra aba e confirme a exclusão pelo painel.
 
 **Resultado esperado.** A entrada desaparece das duas listas. Os demais itens continuam visíveis.
+
+## Cópia da lista de convidados
+
+Adicione duas pessoas fictícias, copie a lista pelo painel e cole o conteúdo em um editor de texto.
+
+**Resultado esperado.** O texto contém o título da lista e uma linha por convidado. Confira os nomes completos.
